@@ -1,2 +1,19 @@
-# ALU_DESIGN
-Designed and verified an Arithmetic Logic Unit (ALU) using Verilog HDL, supporting arithmetic and logical operations such as addition, subtraction, AND, OR, XOR, and comparison. Validated functionality through simulation and testbench-based verification to ensure correct operation and output behavior.
+# ALU Design in Verilog  
+
+## Objective  
+Design a simple ALU using Verilog.
+
+## Operations  
+- Addition  
+- Subtraction  
+- AND  
+- OR  
+
+## Tools  
+ModelSim / Vivado  / xlink ise
+
+
+## Learning  
+- Combinational logic design  
+- Verilog case statements  
+- Testbench basics  
